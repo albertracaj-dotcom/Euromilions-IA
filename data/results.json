@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-12",
   "sourceName": "LottoData / lottery-archive (arxiu comunitari; dades no oficials)",
   "sourceUrl": "https://github.com/dev-baris/lottery-archive/blob/main/eu/euromillions/results.csv",
-  "drawCount": 2005,
-  "latestDraw": "2026-12-08",
+  "drawCount": 2006,
+  "latestDraw": "2026-12-11",
   "draws": [
     {
       "date": "2004-02-13",
@@ -28073,6 +28073,20 @@
       "stars": [
         5,
         8
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "numbers": [
+        22,
+        25,
+        32,
+        37,
+        39
+      ],
+      "stars": [
+        3,
+        4
       ]
     }
   ]
